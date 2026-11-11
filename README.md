@@ -6,43 +6,52 @@
 
 | Total Problems | Topics |
 |---|---|
-| 71 | 23 |
+| 85 | 24 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (1)
+- [*special](#special) (1)
+- [Uncategorized](#uncategorized) (3)
 - [binary search](#binary-search) (5)
 - [bitmasks](#bitmasks) (6)
-- [brute force](#brute-force) (14)
-- [constructive algorithms](#constructive-algorithms) (13)
+- [brute force](#brute-force) (16)
+- [constructive algorithms](#constructive-algorithms) (14)
 - [data structures](#data-structures) (2)
 - [dfs and similar](#dfs-and-similar) (1)
-- [dp](#dp) (5)
+- [dp](#dp) (7)
 - [expression parsing](#expression-parsing) (2)
 - [games](#games) (1)
 - [geometry](#geometry) (1)
 - [graph matchings](#graph-matchings) (1)
-- [greedy](#greedy) (14)
+- [greedy](#greedy) (18)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (39)
-- [math](#math) (27)
+- [implementation](#implementation) (43)
+- [math](#math) (32)
 - [number theory](#number-theory) (5)
 - [probabilities](#probabilities) (1)
 - [schedules](#schedules) (1)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (9)
-- [strings](#strings) (10)
+- [strings](#strings) (12)
 - [two pointers](#two-pointers) (1)
 
 ---
+
+### *special
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [PyPy 3-64](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/158/A%20-%20Next%20Round/solution.txt) |
 
 ### Uncategorized
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 102951B | [Studying Algorithms](https://codeforces.com/contest/102951/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/102951/B%20-%20Studying%20Algorithms/solution.cpp) |
+| 105838H | [Defense Deployment](https://codeforces.com/contest/105838/problem/H) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/105838/H%20-%20Defense%20Deployment/solution.cpp) |
+| 105838K | [ruskal's Reconstruction Number](https://codeforces.com/contest/105838/problem/K) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/105838/K%20-%20ruskal's%20Reconstruction%20Number/solution.cpp) |
 
 ### binary search
 
@@ -69,8 +78,10 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [PyPy 3-64](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/4/A%20-%20Watermelon/solution.txt) |
 | 80A | [Panoramix's Prediction](https://codeforces.com/contest/80/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/80/A%20-%20Panoramix's%20Prediction/solution.cpp) |
 | 96B | [Lucky Numbers (easy)](https://codeforces.com/contest/96/problem/B) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/96/B%20-%20Lucky%20Numbers%20(easy)/solution.cpp) |
+| 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [PyPy 3-64](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/231/A%20-%20Team/solution.txt) |
 | 271A | [Beautiful Year](https://codeforces.com/contest/271/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/271/A%20-%20Beautiful%20Year/solution.cpp) |
 | 279B | [Books](https://codeforces.com/contest/279/problem/B) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/279/B%20-%20Books/solution.cpp) |
 | 546C | [Soldier and Cards](https://codeforces.com/contest/546/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/546/C%20-%20Soldier%20and%20Cards/solution.cpp) |
@@ -101,6 +112,7 @@
 | 2167C | [Isamatdin and His Magic Wand!](https://codeforces.com/contest/2167/problem/C) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2167/C%20-%20Isamatdin%20and%20His%20Magic%20Wand!/solution.cpp) |
 | 2182A | [New Year String](https://codeforces.com/contest/2182/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2182/A%20-%20New%20Year%20String/solution.cpp) |
 | 2185A | [Perfect Root](https://codeforces.com/contest/2185/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2185/A%20-%20Perfect%20Root/solution.cpp) |
+| 2208A | [Bingo Candies](https://codeforces.com/contest/2208/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2208/A%20-%20Bingo%20Candies/solution.cpp) |
 
 ### data structures
 
@@ -119,7 +131,9 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 996A | [Hit the Lottery](https://codeforces.com/contest/996/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/996/A%20-%20Hit%20the%20Lottery/solution.cpp) |
 | 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.cpp) |
+| 1180A | [Alex and a Rhombus](https://codeforces.com/contest/1180/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1180/A%20-%20Alex%20and%20a%20Rhombus/solution.cpp) |
 | 1323A | [Even Subset Sum Problem](https://codeforces.com/contest/1323/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1323/A%20-%20Even%20Subset%20Sum%20Problem/solution.cpp) |
 | 1872E | [Data Structures Fan](https://codeforces.com/contest/1872/problem/E) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1872/E%20-%20Data%20Structures%20Fan/solution.cpp) |
 | 2178B | [Impost or Sus](https://codeforces.com/contest/2178/problem/B) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2178/B%20-%20Impost%20or%20Sus/solution.cpp) |
@@ -154,7 +168,10 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 58A | [Chat room](https://codeforces.com/contest/58/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/58/A%20-%20Chat%20room/solution.cpp) |
+| 231A | [Team](https://codeforces.com/contest/231/problem/A) | 800 | [PyPy 3-64](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/231/A%20-%20Team/solution.txt) |
 | 258A | [Little Elephant and Bits](https://codeforces.com/contest/258/problem/A) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/258/A%20-%20Little%20Elephant%20and%20Bits/solution.cpp) |
+| 996A | [Hit the Lottery](https://codeforces.com/contest/996/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/996/A%20-%20Hit%20the%20Lottery/solution.cpp) |
 | 1323A | [Even Subset Sum Problem](https://codeforces.com/contest/1323/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1323/A%20-%20Even%20Subset%20Sum%20Problem/solution.cpp) |
 | 1325A | [EhAb AnD gCd](https://codeforces.com/contest/1325/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1325/A%20-%20EhAb%20AnD%20gCd/solution.cpp) |
 | 1476A | [K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1476/A%20-%20K-divisible%20Sum/solution.cpp) |
@@ -168,6 +185,7 @@
 | 2179B | [Blackslex and Showering](https://codeforces.com/contest/2179/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2179/B%20-%20Blackslex%20and%20Showering/solution.cpp) |
 | 2182A | [New Year String](https://codeforces.com/contest/2182/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2182/A%20-%20New%20Year%20String/solution.cpp) |
 | 2185B | [Prefix Max](https://codeforces.com/contest/2185/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2185/B%20-%20Prefix%20Max/solution.cpp) |
+| 2229B | [Absolute Cinema](https://codeforces.com/contest/2229/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2229/B%20-%20Absolute%20Cinema/solution.cpp) |
 
 ### hashing
 
@@ -181,6 +199,7 @@
 |---|---------|------------|----------|
 | 4C | [Registration System](https://codeforces.com/contest/4/problem/C) | 1300 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/4/C%20-%20Registration%20System/solution.cpp) |
 | 32B | [Borze](https://codeforces.com/contest/32/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/32/B%20-%20Borze/solution.cpp) |
+| 44A | [Indian Summer](https://codeforces.com/contest/44/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/44/A%20-%20Indian%20Summer/solution.cpp) |
 | 59A | [Word](https://codeforces.com/contest/59/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/59/A%20-%20Word/solution.cpp) |
 | 61A | [Ultra-Fast Mathematician](https://codeforces.com/contest/61/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/61/A%20-%20Ultra-Fast%20Mathematician/solution.cpp) |
 | 69A | [Young Physicist](https://codeforces.com/contest/69/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/69/A%20-%20Young%20Physicist/solution.cpp) |
@@ -191,6 +210,7 @@
 | 144A | [Arrival of the General](https://codeforces.com/contest/144/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/144/A%20-%20Arrival%20of%20the%20General/solution.cpp) |
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.cpp) |
 | 151A | [Soft Drinking](https://codeforces.com/contest/151/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/151/A%20-%20Soft%20Drinking/solution.cpp) |
+| 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [PyPy 3-64](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/158/A%20-%20Next%20Round/solution.txt) |
 | 200B | [Drinks](https://codeforces.com/contest/200/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/200/B%20-%20Drinks/solution.cpp) |
 | 228A | [Is your horseshoe on the other hoof?](https://codeforces.com/contest/228/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/228/A%20-%20Is%20your%20horseshoe%20on%20the%20other%20hoof%3F/solution.cpp) |
 | 248A | [Cupboards](https://codeforces.com/contest/248/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/248/A%20-%20Cupboards/solution.cpp) |
@@ -198,10 +218,12 @@
 | 266B | [Queue at the School](https://codeforces.com/contest/266/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/266/B%20-%20Queue%20at%20the%20School/solution.cpp) |
 | 275A | [Lights Out](https://codeforces.com/contest/275/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/275/A%20-%20Lights%20Out/solution.cpp) |
 | 279B | [Books](https://codeforces.com/contest/279/problem/B) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/279/B%20-%20Books/solution.cpp) |
+| 282A | [Bit++](https://codeforces.com/contest/282/problem/A) | 800 | [PyPy 3-64](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/282/A%20-%20Bit%2B%2B/solution.txt) |
 | 486A | [Calculating Function](https://codeforces.com/contest/486/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/486/A%20-%20Calculating%20Function/solution.cpp) |
 | 705A | [Hulk](https://codeforces.com/contest/705/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/705/A%20-%20Hulk/solution.cpp) |
 | 742A | [Arpa’s hard exam and Mehrdad’s naive cheat](https://codeforces.com/contest/742/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/742/A%20-%20Arpa%E2%80%99s%20hard%20exam%20and%20Mehrdad%E2%80%99s%20naive%20cheat/solution.cpp) |
 | 855A | [Tom Riddle's Diary](https://codeforces.com/contest/855/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/855/A%20-%20Tom%20Riddle's%20Diary/solution.cpp) |
+| 1180A | [Alex and a Rhombus](https://codeforces.com/contest/1180/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1180/A%20-%20Alex%20and%20a%20Rhombus/solution.cpp) |
 | 1323A | [Even Subset Sum Problem](https://codeforces.com/contest/1323/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1323/A%20-%20Even%20Subset%20Sum%20Problem/solution.cpp) |
 | 1560A | [Dislike of Threes](https://codeforces.com/contest/1560/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1560/A%20-%20Dislike%20of%20Threes/solution.cpp) |
 | 1791A | [Codeforces Checking](https://codeforces.com/contest/1791/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1791/A%20-%20Codeforces%20Checking/solution.cpp) |
@@ -223,6 +245,8 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1A | [Theatre Square](https://codeforces.com/contest/1/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1/A%20-%20Theatre%20Square/solution.cpp) |
+| 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [PyPy 3-64](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/4/A%20-%20Watermelon/solution.txt) |
 | 69A | [Young Physicist](https://codeforces.com/contest/69/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/69/A%20-%20Young%20Physicist/solution.cpp) |
 | 148A | [Insomnia cure](https://codeforces.com/contest/148/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/148/A%20-%20Insomnia%20cure/solution.cpp) |
 | 151A | [Soft Drinking](https://codeforces.com/contest/151/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/151/A%20-%20Soft%20Drinking/solution.cpp) |
@@ -230,6 +254,7 @@
 | 258A | [Little Elephant and Bits](https://codeforces.com/contest/258/problem/A) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/258/A%20-%20Little%20Elephant%20and%20Bits/solution.cpp) |
 | 486A | [Calculating Function](https://codeforces.com/contest/486/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/486/A%20-%20Calculating%20Function/solution.cpp) |
 | 742A | [Arpa’s hard exam and Mehrdad’s naive cheat](https://codeforces.com/contest/742/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/742/A%20-%20Arpa%E2%80%99s%20hard%20exam%20and%20Mehrdad%E2%80%99s%20naive%20cheat/solution.cpp) |
+| 1180A | [Alex and a Rhombus](https://codeforces.com/contest/1180/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1180/A%20-%20Alex%20and%20a%20Rhombus/solution.cpp) |
 | 1328A | [Divisibility Problem](https://codeforces.com/contest/1328/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1328/A%20-%20Divisibility%20Problem/solution.cpp) |
 | 1420B | [Rock and Lever](https://codeforces.com/contest/1420/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1420/B%20-%20Rock%20and%20Lever/solution.cpp) |
 | 1476A | [K-divisible Sum](https://codeforces.com/contest/1476/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1476/A%20-%20K-divisible%20Sum/solution.cpp) |
@@ -250,6 +275,8 @@
 | 2193A | [DBMB and the Array](https://codeforces.com/contest/2193/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2193/A%20-%20DBMB%20and%20the%20Array/solution.cpp) |
 | 2195A | [Sieve of Erato67henes](https://codeforces.com/contest/2195/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2195/A%20-%20Sieve%20of%20Erato67henes/solution.cpp) |
 | 2197A | [Friendly Numbers](https://codeforces.com/contest/2197/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2197/A%20-%20Friendly%20Numbers/solution.cpp) |
+| 2208A | [Bingo Candies](https://codeforces.com/contest/2208/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2208/A%20-%20Bingo%20Candies/solution.cpp) |
+| 2229B | [Absolute Cinema](https://codeforces.com/contest/2229/problem/B) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/2229/B%20-%20Absolute%20Cinema/solution.cpp) |
 
 ### number theory
 
@@ -297,7 +324,9 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 58A | [Chat room](https://codeforces.com/contest/58/problem/A) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/58/A%20-%20Chat%20room/solution.cpp) |
 | 59A | [Word](https://codeforces.com/contest/59/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/59/A%20-%20Word/solution.cpp) |
+| 71A | [Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | [PyPy 3-64](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/71/A%20-%20Way%20Too%20Long%20Words/solution.txt) |
 | 141A | [Amusing Joke](https://codeforces.com/contest/141/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/141/A%20-%20Amusing%20Joke/solution.cpp) |
 | 208A | [Dubstep](https://codeforces.com/contest/208/problem/A) | 900 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/208/A%20-%20Dubstep/solution.cpp) |
 | 855A | [Tom Riddle's Diary](https://codeforces.com/contest/855/problem/A) | 800 | [C++23 (GCC 14-64, msys2)](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/855/A%20-%20Tom%20Riddle's%20Diary/solution.cpp) |
