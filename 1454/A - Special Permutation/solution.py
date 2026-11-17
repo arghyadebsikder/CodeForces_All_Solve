@@ -3,12 +3,12 @@
  
 def f():
     a = int(input())
-    print(a, end="")
-    for i in range(1, a):
-        print(f" {i}", end="")    
-    print("")
+    print(a, end = ' ')
+    for i in range(1, a - 1):
+        print(i, end = ' ')
+    print(a - 1)
     
-    
+ 
 z = int(input())
 while z:
     f()
