@@ -6,15 +6,17 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 3 |
+| 2 | 5 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [brute force](#brute-force) (1)
+- [constructive algorithms](#constructive-algorithms) (1)
 - [implementation](#implementation) (1)
 - [math](#math) (1)
+- [probabilities](#probabilities) (1)
 
 ---
 
@@ -23,6 +25,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [Python 3](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.py) |
+
+### constructive algorithms
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1454A | [Special Permutation](https://codeforces.com/contest/1454/problem/A) | 800 | [Python 3](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1454/A%20-%20Special%20Permutation/solution.py) |
 
 ### implementation
 
@@ -35,6 +43,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 546A | [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | 800 | [Python 3](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/546/A%20-%20Soldier%20and%20Bananas/solution.py) |
+
+### probabilities
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1454A | [Special Permutation](https://codeforces.com/contest/1454/problem/A) | 800 | [Python 3](https://github.com/arghyadebsikder/CodeForces_All_Solve/blob/HEAD/1454/A%20-%20Special%20Permutation/solution.py) |
 
 ---
 
